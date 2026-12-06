@@ -1,0 +1,7 @@
+libgl1
+libegl1
+libosmesa6
+libglx-mesa0
+libxrender1
+libxext6
+fonts-dejavu-core

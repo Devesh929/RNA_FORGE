@@ -1,17 +1,17 @@
+> **Studio update:** The user’s V4 Colab execution reproduced all 443 accepted image hashes and matching task/certificate/experiment records. The Streamlit app is implemented; deployment verification is pending. Reported approximate pilot results: Claude 84% / 99%, GPT 87% / 93%, Gemini 86% / 99% (without / with Python tools). These are team observations, not audited full-benchmark scores. Older statements below describe the earlier release stage.
+
 # Model evaluation register and diagnostic hypotheses
 
-Status: no per-task model predictions were supplied with the Colab archive. The following two approximate percentages were reported by the team in conversation, not independently scored. Exact Claude version, subset, denominator, model settings, and whether other providers were included remain unconfirmed. Do not publish as verified model results.
+Status: the team reported approximate results for Claude, GPT and Gemini in tool-disabled and Python-enabled conditions. No individual model predictions were supplied with the Colab archive. Exact model IDs, task subsets, denominators and settings remain undocumented. Do not present these as independently verified full-benchmark results.
 
-| Model | Tool condition | Reported accuracy | N | Correct | Evidence status |
-|---|---|---:|---:|---:|---|
-| Claude (version unconfirmed) | No Python | ~84% | — | — | Team-reported, unverified |
-| Claude (version unconfirmed) | Python enabled | ~99% | — | — | Team-reported, unverified |
-| GPT (choose exact model ID) | No Python | — | — | — | Not run |
-| GPT (same exact model ID) | Python enabled | — | — | — | Not run |
-| Gemini (choose exact model ID) | No Python | — | — | — | Not run |
-| Gemini (same exact model ID) | Python enabled | — | — | — | Not run |
+| Model | Without Python | With Python | Difference | Evidence status |
+|---|---:|---:|---:|---|
+| Claude | ~84% | ~99% | +15 pp | Team-reported pilot |
+| GPT | ~87% | ~93% | +6 pp | Team-reported pilot |
+| Gemini | ~86% | ~99% | +13 pp | Team-reported pilot |
+| Unweighted model average | ~85.67% | ~97% | +11.33 pp | Arithmetic on reported values |
 
-The reported difference is approximately 15 percentage points only if the two conditions used the same cohort and scoring rules. If the run used one 20-task demo, scores can only change in increments of 5 points. Record raw counts rather than rounding to 84% or 99%. No numerical scores are imputed for untested providers.
+These differences can be interpreted as matched tool effects only after confirming identical task cohorts and scoring. If the sample was one 20-task demo, accuracy can change only in 5-point increments; record raw counts. The Streamlit evaluation workspace calculates real class/operation results from uploaded `task_id,prediction` CSVs. No numerical class-wise scores are imputed.
 
 ## Class-wise diagnostic hypotheses (not observed model errors)
 

@@ -1,0 +1,43 @@
+/* A restrained editorial research workspace. Native controls retain their labels and keyboard focus. */
+:root { --ink:#18332f; --muted:#65716b; --accent:#146c62; --line:#d9dfd5; --paper:#f7f7f2; }
+.stApp { background:var(--paper); }
+[data-testid="stHeader"] { background:transparent; }
+[data-testid="stToolbar"] { right:1.1rem; }
+.block-container { max-width:1440px; padding:2.7rem 3.2rem 3rem; }
+.stApp h1,.stApp h2,.stApp h3 { color:var(--ink); letter-spacing:-.035em; }
+.stApp h1 { font-family:Georgia,'Times New Roman',serif; font-weight:500; font-size:clamp(2.2rem,4vw,4rem); line-height:1.04; }
+.stApp h2 { font-weight:600; font-size:1.7rem; }
+.stApp h3 { font-weight:650; font-size:1.13rem; }
+.stApp p { line-height:1.6; }
+.rf-mast { display:flex; justify-content:space-between; align-items:center; gap:1rem; border-bottom:1px solid var(--line); padding:0 0 1.1rem; }
+.rf-wordmark { font-size:2.15rem; font-weight:760; letter-spacing:-.10em; color:var(--ink); line-height:1; }
+.rf-wordmark span { color:var(--accent); }
+.rf-submark { color:var(--muted); font-size:.72rem; text-transform:uppercase; letter-spacing:.14em; font-weight:650; }
+.rf-eyebrow { color:var(--accent); text-transform:uppercase; font-size:.72rem; font-weight:750; letter-spacing:.17em; margin:1.15rem 0 .55rem; }
+.rf-hero { max-width:770px; font-family:Georgia,'Times New Roman',serif; font-size:clamp(2.7rem,5.2vw,5.0rem); font-weight:400; line-height:.99; letter-spacing:-.06em; color:var(--ink); margin:1.2rem 0 1rem; }
+.rf-hero em { color:var(--accent); font-weight:400; }
+.rf-lede { font-size:1.06rem; line-height:1.65; color:#475a51; max-width:700px; margin-bottom:1.1rem; }
+.rf-rule { border:0; border-top:1px solid var(--line); margin:1.6rem 0 1.0rem; }
+.rf-kicker { font-size:.69rem; font-weight:750; color:#68766a; letter-spacing:.13em; text-transform:uppercase; }
+.rf-title { color:var(--ink); font-weight:700; font-size:1.11rem; line-height:1.3; margin:.35rem 0; }
+.rf-caption { color:#65716b; font-size:.83rem; line-height:1.5; margin:.15rem 0 .55rem; }
+.rf-statline { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:1rem 0; margin:1.15rem 0; }
+.rf-stat { padding:0 1rem; border-left:1px solid var(--line); }
+.rf-stat:first-child { border-left:0; padding-left:0; }
+.rf-value { font-family:Georgia,serif; font-size:clamp(1.45rem,2.5vw,2.4rem); color:var(--ink); line-height:1.1; font-variant-numeric:tabular-nums; }
+.rf-stat label { display:block; color:var(--muted); font-size:.76rem; margin-top:.35rem; }
+.rf-panel { border-left:3px solid var(--accent); padding:.65rem 1rem; background:#edf1e9; color:var(--ink); font-size:.91rem; }
+.rf-question { font-family:Georgia,serif; font-size:1.52rem; line-height:1.43; color:var(--ink); margin:.4rem 0 1rem; }
+.rf-answer { font-size:2.4rem; font-family:Georgia,serif; color:var(--accent); line-height:1.2; overflow-wrap:anywhere; }
+.rf-check { color:#146c62; font-weight:700; font-size:.83rem; }
+.rf-cardimage { display:flex; align-items:center; justify-content:center; height:230px; background:white; border:1px solid var(--line); overflow:hidden; padding:7px; }
+.rf-cardimage img { max-width:100%; max-height:100%; object-fit:contain; }
+.rf-foot { border-top:1px solid var(--line); margin-top:2.6rem; padding-top:1rem; font-size:.77rem; color:var(--muted); display:flex; justify-content:space-between; gap:1rem; }
+[data-testid="stRadio"] div[role="radiogroup"] { gap:.4rem 1.1rem; flex-wrap:wrap; }
+[data-testid="stRadio"] div[role="radiogroup"] label { padding:.1rem 0; font-weight:550; }
+.stButton button,.stDownloadButton button { border-radius:4px; min-height:2.45rem; font-weight:600; }
+.stButton button[kind="primary"] { background:var(--accent); border-color:var(--accent); color:white; }
+[data-testid="stImage"] img { object-fit:contain; background:white; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-color:var(--line); border-radius:5px; }
+[data-testid="stMarkdownContainer"] code { overflow-wrap:anywhere; }
+@media(max-width:800px) { .block-container {padding:2.3rem 1.15rem;} .rf-submark{display:none;} .rf-statline{grid-template-columns:repeat(2,1fr);gap:1rem;} .rf-stat:nth-child(3){border-left:0;padding-left:0;} .rf-cardimage{height:180px;} .rf-foot{display:block;} }

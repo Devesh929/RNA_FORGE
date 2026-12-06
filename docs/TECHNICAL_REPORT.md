@@ -1,6 +1,8 @@
+> **Studio update:** The user’s V4 Colab execution reproduced all 443 accepted image hashes and matching task/certificate/experiment records. The Streamlit app is implemented; deployment verification is pending. Reported approximate pilot results: Claude 84% / 99%, GPT 87% / 93%, Gemini 86% / 99% (without / with Python tools). These are team observations, not audited full-benchmark scores. Older statements below describe the earlier release stage.
+
 # RNAForge V4 — Technical submission report
 **Innodata AI Hackathon | Track 2: Visual Task Factory**  
-**Status:** Local production run verified; cross-environment reproduction, expert review and VLM experiments pending.  
+**Status:** Local production and Colab reproduction verified; independent expert review and item-level VLM evaluation pending.  
 **Basis:** Executed V4 source, configuration, saved PNGs, `tasks.jsonl`, certificates, tests and integrity audit. This report describes our interpretation of the task, not a verbatim official rubric; the complete original marking scheme was not available in the supplied HTML export.
 
 ## 1. Problem and motivation

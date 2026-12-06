@@ -1,0 +1,10 @@
+test_export_and_scoring (test_studio.StudioTests.test_export_and_scoring) ... ok
+test_normalization_and_invalid_input (test_studio.StudioTests.test_normalization_and_invalid_input) ... ok
+test_pair_contract (test_studio.StudioTests.test_pair_contract) ... ok
+test_reference (test_studio.StudioTests.test_reference) ... ok
+test_replay_operations (test_studio.StudioTests.test_replay_operations) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 29.128s
+
+OK

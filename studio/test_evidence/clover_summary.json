@@ -1,0 +1,21 @@
+{
+  "candidate_target": 4,
+  "candidate_images": 2,
+  "accepted_images": 2,
+  "rejected_images": 0,
+  "verified_tasks": 18,
+  "distinct_question_texts": 9,
+  "source_world_labels": 2,
+  "task_families": {
+    "cloverleaf": 18
+  },
+  "tests_passed": 10,
+  "tests_total": 10,
+  "matched_groups": 0,
+  "matched_representation_groups": 0,
+  "target_met": false,
+  "nonempty_validation": true,
+  "accepted_image_families": {
+    "cloverleaf": 2
+  }
+}

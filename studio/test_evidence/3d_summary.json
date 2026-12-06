@@ -1,0 +1,21 @@
+{
+  "candidate_target": 4,
+  "candidate_images": 1,
+  "accepted_images": 1,
+  "rejected_images": 0,
+  "verified_tasks": 6,
+  "distinct_question_texts": 6,
+  "source_world_labels": 1,
+  "task_families": {
+    "3d_projection": 6
+  },
+  "tests_passed": 2,
+  "tests_total": 2,
+  "matched_groups": 0,
+  "matched_representation_groups": 0,
+  "target_met": false,
+  "nonempty_validation": true,
+  "accepted_image_families": {
+    "3d_projection": 1
+  }
+}
