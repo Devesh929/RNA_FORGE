@@ -148,6 +148,59 @@ RNAForge uses deterministic scientific programs and cached biological inputs, no
 
 See [technical report](docs/TECHNICAL_REPORT.md), [verification protocols](PROTOCOLS.md) and [data card](docs/DATA_AND_LIMITATIONS.md) for equations and the exact scope of each protocol. The two answer paths are separate, but use shared public drawing conventions; the decoder is not a general-purpose OCR or molecular structure recognizer.
 
+## Our USP: independently verifying generated images, questions and answers
+
+The challenge is not simply generating a scientific figure and calculating an answer from its source data. A rendering error, overlapping molecular connections, or an unreadable annotation could make an otherwise correct question impossible to answer from the final image. RNAForge therefore computes answers through two separate paths: one from the original scientific data and another from evidence recovered directly from the delivered PNG.
+
+### Worked example — reasoning about a hypothetical RNA mutation
+
+<img src="studio/readme_assets/scoped_cloverleaf.jpg" alt="Actual RNAForge cloverleaf RNA figure with purple and orange highlighted stems" width="600">
+
+*Actual accepted RNAForge figure, displayed as a preview. The verification was performed on the original 1,800 × 1,800 PNG.*
+
+**Generated question:** If every C is replaced by A in the purple stem, keeping endpoints fixed, how many displayed pairs become incompatible? Allow AU, UA, GC, CG, GU and UG only.
+
+This question requires identifying the correct molecular region, tracing its connections, determining the nucleotide types at both ends of each connection, applying a hypothetical substitution and checking the resulting pairs against the allowed pairing rules.
+
+#### How the factory generates and verifies this task
+
+1. **Generate the scientific image.** Load the RNA sequence and projected consensus pairing graph from the Rfam-derived inputs. Select valid stems and render the cloverleaf structure programmatically, highlighting the relevant connections and encoding nucleotide types through colors and a visible legend.
+2. **Generate the question.** Select the supported mutation-compatibility operation (`purple_mutation`), bind it to the purple stem and specify the substitution C → A, fixed endpoints, allowed pair types and integer answer format. The same operation can be applied to different molecular structures and stems.
+3. **Calculate the reference answer from biological data.** Read the seven original pairs using the source sequence and pair indices. Apply the substitution to each pair and count those that are no longer allowed.
+4. **Validate the delivered image independently.** Reopen the saved PNG. OpenCV detects colored nucleotide components and purple pairing strokes. The decoder checks that each recovered connection has exactly two distinct endpoints, has sufficient visible line continuity and does not reuse endpoints. It also checks the legend against the protocol's visible template. No original sequence, source pair coordinates or expected answer is provided to the pixel decoder.
+5. **Recalculate the answer from the recovered image evidence.** Recover the pair-type histogram from the PNG, compare it with the scientific source histogram and independently apply the substitution rule to the recovered pair types. The task is accepted only if the required evidence is recoverable, applicable checks pass and the two answers agree.
+
+#### Actual calculation from the accepted image
+
+| Original pair type (either orientation) | Recovered count | After C → A | Compatible? |
+|---|---:|---|---|
+| G–C | 5 | G–A | No |
+| G–U | 1 | G–U | Yes |
+| A–U | 1 | A–U | Yes |
+| **Total** | **7** | | **5 incompatible pairs** |
+
+**Scientific reference answer = 5. Image-derived answer = 5.**
+
+The question and answer are therefore supported by the same seven visible connections. This is a fixed-endpoint compatibility calculation, not a prediction of how the mutated RNA would refold.
+
+#### Testing whether the verifier catches missing evidence
+
+The factory also creates deliberately corrupted copies for selected verification tests. For this exact example, it removes the purple pairing strokes and checks whether the original pair evidence can still be recovered. The recorded purple-stem removal test passed: the corruption was detected. The orange-stem removal test also passed.
+
+| Actual V4 verification record | Result |
+|---|---|
+| Task ID | `7513a754b1eb2687ae0a23f8` |
+| Original PNG | `scoped_AB003409.1_96-167_scope00_direct_1800.png` |
+| Source-derived answer | 5 |
+| Independently image-derived answer | 5 |
+| Recovered purple pair histogram | CG: 5, GU: 1, AU: 1 |
+| Selected purple-stroke removal test | Passed |
+| Certification scope | Purple stem only |
+
+The original image hash, answer agreement and recovered evidence are stored in `certificates.jsonl`; question and source-pair records are stored in `tasks.jsonl`, and corruption results in `tests.json`. These files are included in [the actual reference export](studio_data/reference.zip).
+
+**Why this is our USP:** instead of relying on an answer key that is correct only in the underlying data, RNAForge checks that the actual rendered image supports the requested reasoning. This reduces manual annotation and enables reproducible, auditable task generation. The verifier is specific to the scientific representation and the question's evidence scope; it does not claim to reconstruct every molecular detail or independently OCR every printed letter. The same two-path principle is applied through different decoding protocols across the supported scientific classes.
+
 ## Scientific class catalog and actual worked examples
 
 These are preview thumbnails of original accepted PNGs, not generated mockups. Full-resolution images are available in the app and reference ZIP. The two cloverleaf protocols are distinct technical labels within a shared visual family.
