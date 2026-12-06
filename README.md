@@ -1,21 +1,89 @@
 # RNAForge Studio
 
-**Scientific visual reasoning, grounded in molecular structure.**  
+**A scientifically grounded visual task factory for evaluating multimodal AI.**  
 Innodata AI Hackathon · Track 2: Visual Task Factory
 
-RNAForge is a configurable research instrument: generate scientific RNA figures, construct executable reasoning questions, recover question-relevant visual evidence and certify answers against the scientific source. The Streamlit workspace makes the original V4 engine and reproduced benchmark accessible without a separate frontend or API service.
+[![Open RNAForge Studio](https://img.shields.io/badge/Launch%20RNAForge%20Studio-Streamlit-176B60?style=for-the-badge&logo=streamlit&logoColor=white)](https://rnaforge-macm9nd7xemkf5gt3i5m7a.streamlit.app/)
 
-| Candidates | Accepted figures | Verified QA | Corruption checks | Technical classes |
+**[Try the interactive application →](https://rnaforge-macm9nd7xemkf5gt3i5m7a.streamlit.app/)** · [Scientific examples](#scientific-class-catalog-and-actual-worked-examples) · [How it works](#problem-and-approach) · [Model experiments](#experimental-framework)
+
+## What problem are we solving?
+
+A multimodal AI model can describe a scientific figure convincingly without necessarily understanding the relationships encoded in it. For example, recognizing a drawing as RNA is not the same as tracing its base pairs, interpreting chemical-probing annotations, comparing alternative folds or calculating a molecular property from the visible evidence.
+
+Building a reliable benchmark for these abilities is difficult: scientific images must be meaningful, questions must have unambiguous answers, and the answer must actually be recoverable from the delivered image. Generating a plausible image and asking a language model to invent a question does not establish those guarantees.
+
+**RNAForge addresses this with a reusable factory, rather than just a fixed dataset.** It constructs molecular worlds from cached scientific sources, renders multiple scientific representations, generates mathematical question contracts, computes reference answers, checks question-relevant evidence directly in the saved image and exports accepted tasks with verification records. It also creates matched experiments to study how representation, resolution and computational tools affect model performance.
+
+## What is RNA, and why did we choose it?
+
+**RNA (ribonucleic acid)** is a biological molecule composed of nucleotides represented by four bases: A (adenine), C (cytosine), G (guanine) and U (uracil). RNA is often single-stranded, but regions of a strand can pair with one another and fold into intricate structures. Its sequence and folding are important to many cellular functions.
+
+| Biological role | Why it matters |
+|---|---|
+| Messenger RNA (mRNA) | Carries genetic instructions used to make proteins. |
+| Transfer RNA (tRNA) | Delivers amino acids during protein synthesis; its characteristic secondary structure resembles a cloverleaf. |
+| Ribosomal RNA (rRNA) | Forms the structural and catalytic core of the ribosome, the machinery that builds proteins. |
+| Regulatory and catalytic RNA | Helps regulate genes, respond to molecular signals and, in some cases, catalyze reactions. |
+
+RNA is important in molecular biology, genomics and RNA-based therapeutics. For our benchmark, it also offers an unusually useful combination of **biological relevance, mathematical structure and visual diversity**:
+
+- **Explicit ground truth for bounded tasks:** a sequence, displayed pair set, measured annotation or deposited coordinate can be represented numerically and queried reproducibly.
+- **Meaningful variation:** different sequences, molecular families, folds, interactions and experimental measurements change the underlying problem, not just the image colors.
+- **Rich scientific representations:** a small cloverleaf, a 1,532-nucleotide ribosomal RNA drawing, a probability dot plot, a comparative alignment and a projected molecular cartoon exercise different forms of visual reasoning.
+- **Multiple reasoning levels:** counting and locating features, interpreting legends, graph topology, set operations, mutation compatibility, probabilities and spatial comparisons.
+- **Controlled experiments:** equivalent molecular evidence can be rendered as a direct structure or an explicit structured figure, making it possible to investigate whether a model struggles with extracting evidence or applying a rule.
+
+The objective is **not to predict new RNA structures or diagnose disease**. It is to evaluate bounded scientific visual reasoning using reproducible molecular evidence. The source data include predicted folds, projected consensus structures, experimental measurements and deposited structural coordinates; these are distinct types of evidence and are not interchangeable.
+
+*Biology background: [NHGRI RNA fact sheet](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/ribonucleic-acid-fact-sheet) · [RNA structure and function](https://www.ncbi.nlm.nih.gov/books/NBK558999/).*
+
+## Benchmark at a glance
+
+| Candidates | Accepted figures | Verified QA records | Selected corruption checks | Technical classes |
 |---:|---:|---:|---:|---:|
 | 600 | 443 | 4,509 | 961/961 | 15 |
 
-**Reproduction:** 443/443 accepted PNGs in the user's Colab output are byte-identical to the local V4 reference; task, certificate, configuration, matched-experiment and verification records also match. This is a reproduction of the implemented protocols, not independent expert validation.
+The release contains **102 source-world labels, 132 distinct question texts and 45 operation labels**. It includes 102 native scientific figures, 107 scoped direct figures and 234 structured figures. These counts include related representation/resolution variants; they are not 443 independent biological samples or 4,509 unique question formulations. The factory rejected 157 candidate images.
+
+**Reproduction:** 443/443 accepted PNGs in the Colab output were byte-identical to the local V4 reference; task, certificate, configuration, matched-experiment and verification records also matched. See the [reproduction audit](evidence/colab_reproduction.json), [run summary](evidence/summary.json) and [submission metrics](evidence/submission_metrics.json). This reproduces the implemented protocols, not independent expert validation.
 
 ![Actual RNAForge scientific atlas](studio/readme_assets/atlas.jpg)
 
+*Generated RNAForge examples spanning the supported scientific representations; inspect the original high-resolution images in the application.*
+
+## Try a scientific reasoning task
+
+<table>
+<tr>
+<td width="52%"><img src="studio/readme_assets/scoped_large_rRNA.jpg" alt="Full ribosomal RNA diagram with highlighted pairing links"></td>
+<td>
+
+**Question:** What fraction of displayed pairs in the orange stem are G–C or C–G? Give a reduced fraction.
+
+<details><summary>Reveal the verified answer and reasoning</summary>
+
+The orange stem has seven displayed pairs: six GC/CG pairs and one AU pair. Count the highlighted pairing links, classify their endpoint bases using the legend, then divide six by seven.
+
+**Answer: 6/7.**
+
+The scientific reference solver and protocol-specific saved-image decoder agree. Only the selected stem's evidence is certified, not the entire large molecule.
+
+</details>
+
+Task ID: `be82fb14ae0f92e3255a2e7e`.
+
+</td>
+</tr>
+</table>
+
+[Open the application to explore more tasks](https://rnaforge-macm9nd7xemkf5gt3i5m7a.streamlit.app/).
+
 ## Run the workspace
 
-**Streamlit Community Cloud:** point your repository deployment at `app.py` and choose Python 3.12. `requirements.txt`, `packages.txt` and `.streamlit/config.toml` are included. Read [deployment instructions](STUDIO_SETUP.md) before publishing.
+**Hosted demo:** [Launch RNAForge Studio](https://rnaforge-macm9nd7xemkf5gt3i5m7a.streamlit.app/). No local setup is needed to try the hosted workspace when the app is available. Start with Atlas → Inspect → Compare; then try a small Generate job.
+
+**Deploy your own copy on Streamlit Community Cloud:** point your repository deployment at `app.py` and choose Python 3.12. `requirements.txt`, `packages.txt` and `.streamlit/config.toml` are included. Read [deployment instructions](STUDIO_SETUP.md) before publishing.
 
 **Local:**
 ```bash
@@ -57,6 +125,29 @@ flowchart TD
 
 The reference answer and recovered visual answer follow separate calculation paths. Pixel decoders operate under public figure-specific conventions; certification is bounded to the question's evidence. They do not reconstruct arbitrary biological structures or prove the absence of every possible shortcut.
 
+## How the scientific factory generates and verifies tasks
+
+RNAForge uses deterministic scientific programs and cached biological inputs, not text-to-image generation or LLM-authored answer keys.
+
+| Source or library | Actual role in V4 |
+|---|---|
+| [Rfam](https://rfam.org/) | Aligned RNA sequences and consensus pair projections, including tRNA and large rRNA. |
+| [ViennaRNA](https://www.tbi.univie.ac.at/RNA/) | Cached predicted folds, RNAplot layouts, pairing probabilities and alternative folds. |
+| [RCSB PDB](https://www.rcsb.org/) / [RNA 3D Hub](https://rna.bgsu.edu/rna3dhub/) | Deposited molecular coordinates and FR3D interaction annotations. |
+| [SHAPE-Seq mapping resources](https://github.com/ViennaRNA/DrTutorial/blob/main/scripts/convert_rdat.py) | Mapped published chemical-probing measurements, with missing values preserved. |
+| Biopython, NumPy, SciPy, Pillow, Matplotlib, OpenCV and VTK | Parsing, graph/numerical calculations, deterministic scientific rendering, pixel decoding and coordinate-derived molecular views. |
+
+### Generation and acceptance, step by step
+
+1. **Construct a molecular world.** Preserve nucleotide identities, pair indices, source IDs, chain mappings, coordinates and annotation values as applicable. Check the scientific input constraints; canonical pairing constraints do not apply to all FR3D contact classes.
+2. **Render a candidate image.** Choose a native scientific figure or a matched direct/structured representation. Vary underlying molecules, selected stems, folds, annotations or viewing angles. The scoped high-resolution profiles are 1,800 and 4,200 pixels, with additional 800- and 400-pixel variants. Native protocols retain their calibrated layouts.
+3. **Construct question contracts.** Select a supported operation and explicit evidence scope. For example, the GC fraction uses the displayed stem's GC/CG count divided by its total pair count. Compute the reference answer from scientific facts, not from a model guess.
+4. **Recover visible evidence.** Read the delivered PNG using the relevant protocol's legend and geometry conventions: endpoint colors, pairing strokes, arc endpoints, probability-square dimensions, alignment classes or projected marker centers. Check the applicable visible evidence and reject ambiguous or missing evidence.
+5. **Calculate and compare.** Compute a second answer from the recovered evidence. Accept only when the applicable validation checks and reference/visual answers agree. Record the evidence, answer and image hash in a certificate, and log rejected candidates.
+6. **Challenge and export.** Selected corruption tests remove connections, change annotations or damage other expected evidence. Export accepted tasks, answer-free prompts, certificates, tests, rejections and matched experiments.
+
+See [technical report](docs/TECHNICAL_REPORT.md), [verification protocols](PROTOCOLS.md) and [data card](docs/DATA_AND_LIMITATIONS.md) for equations and the exact scope of each protocol. The two answer paths are separate, but use shared public drawing conventions; the decoder is not a general-purpose OCR or molecular structure recognizer.
+
 ## Scientific class catalog and actual worked examples
 
 These are preview thumbnails of original accepted PNGs, not generated mockups. Full-resolution images are available in the app and reference ZIP. The two cloverleaf protocols are distinct technical labels within a shared visual family.
@@ -81,7 +172,7 @@ These are preview thumbnails of original accepted PNGs, not generated mockups. F
 
 <img src="studio/readme_assets/conservation.jpg" alt="Conservation maps" width="520">
 
-**1 accepted figures · 11 QA records.** Interpret sequence identity at paired nucleotide endpoints.
+**1 accepted figure · 11 QA records.** Interpret sequence identity at paired nucleotide endpoints.
 
 <details><summary>Example question — How many high-identity nucleotides are endpoints of the purple stem pairing links?</summary>
 
@@ -97,7 +188,7 @@ These are preview thumbnails of original accepted PNGs, not generated mockups. F
 
 <img src="studio/readme_assets/variable.jpg" alt="Variable sites" width="520">
 
-**1 accepted figures · 11 QA records.** Read variable-site classes on a full RNA structure.
+**1 accepted figure · 11 QA records.** Read variable-site classes on a full RNA structure.
 
 <details><summary>Example question — How many variable nucleotides are endpoints of the purple stem pairing links?</summary>
 
@@ -129,7 +220,7 @@ These are preview thumbnails of original accepted PNGs, not generated mockups. F
 
 <img src="studio/readme_assets/scoped_cloverleaf.jpg" alt="Cloverleaf · matched views" width="520">
 
-**97 accepted figures · 1004 QA records.** Compare stem composition across direct and structured figures.
+**97 accepted figures · 1,004 QA records.** Compare stem composition across direct and structured figures.
 
 <details><summary>Example question — If every C is replaced by A in the purple stem, keeping endpoints fixed, how many displayed pairs become incompatible? Allow AU, UA, GC, CG, GU and UG only.</summary>
 
@@ -145,7 +236,7 @@ These are preview thumbnails of original accepted PNGs, not generated mockups. F
 
 <img src="studio/readme_assets/scoped_secondary_structure.jpg" alt="Branched secondary RNA" width="520">
 
-**221 accepted figures · 2522 QA records.** Trace named stems, compare pair types and reason about mutations.
+**221 accepted figures · 2,522 QA records.** Trace named stems, compare pair types and reason about mutations.
 
 <details><summary>Example question — What is the number of G–C or C–G pairs in the purple stem minus that in the orange stem?</summary>
 
@@ -340,7 +431,7 @@ python unified.py --input studio_data/scientific_inputs.zip --out run_production
 python audit.py run_production production_output.zip
 ```
 
-The app invokes a separate worker using the original V4 routines. Its interactive budget is capped at 120 exported candidates, with a ten-minute timeout and one concurrent generation job per server. Native source availability and matched block sizes can underfill budgets. Native generators retain calibrated resolutions, while the scoped protocols accept representation/resolution controls. For the original 600-candidate profile use the CLI or the existing Colab notebook.
+The app invokes a separate worker using the original V4 routines. Its interactive budget is capped at 120 exported candidates, with a ten-minute timeout and one concurrent generation job per server. Native source availability and matched block sizes can underfill budgets. Native generators retain calibrated resolutions, while the scoped protocols accept representation/resolution controls. For the original 600-candidate profile use the CLI commands above. The original Colab notebook was used for the reproduction audit but is not included in the current GitHub tree.
 
 ## Documentation and verification
 
@@ -350,8 +441,8 @@ The app invokes a separate worker using the original V4 routines. Its interactiv
 - [Model evaluation register](docs/MODEL_RESULTS.md)
 - [Studio test report](docs/STUDIO_TEST_REPORT.md)
 
-The scientific backend was executed locally through the Streamlit worker adapter. The application entry point was syntax-checked and the dataset, export/scoring and supported replay logic tested. Streamlit itself could not be installed in the authoring environment (network blocked), so browser layout and Community Cloud runtime are not yet independently verified. See the test report for exact scope.
+The scientific backend was executed locally through the Streamlit worker adapter. The application entry point was syntax-checked, and the dataset, export/scoring and supported replay logic were tested. A hosted Streamlit URL has been provided by the team (linked above); independent browser/runtime verification has not been completed. See the test report for exact tested scope.
 
 ## Limitations and release status
 
-V4's automatic certificates are question-specific. Native and structured representations are not independent biological samples. Fixed legends and drawing conventions, dense RNA overlap, finite cached source diversity, provisional split and incomplete noncanonical/atomic reasoning remain limitations. The team should complete expert review, rights clearance and model-run documentation before asserting a public research benchmark release. No unrestricted data redistribution or code license is implied.
+V4's automatic certificates are question-specific. Matched representations and resolution variants are not independent biological samples. The class distribution is imbalanced, and the provisional holdout excludes some technical classes. Fixed legends and drawing conventions, dense RNA overlap, finite cached source diversity, provisional split and incomplete noncanonical/atomic reasoning remain limitations. The team should complete expert review, rights clearance and model-run documentation before asserting a public research benchmark release. No unrestricted data redistribution or code license is implied.
