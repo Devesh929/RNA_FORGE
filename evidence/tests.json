@@ -1,0 +1,6428 @@
+[
+  {
+    "test": "erase scoped pairing connections",
+    "image": "RF00177_large_RNAplot_conservation.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "RF00177_large_RNAplot_conservation.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "RF00177_large_RNAplot_conservation.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "RF00177_large_RNAplot_conservation.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_large_RNAplot_conservation.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "RF00177_large_RNAplot_variable.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "RF00177_large_RNAplot_variable.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "RF00177_large_RNAplot_variable.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "RF00177_large_RNAplot_variable.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_large_RNAplot_variable.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "SRP_65_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "SRP_65_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "SRP_65_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "SRP_65_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "SRP_65_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "SRP_80_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "SRP_80_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "SRP_80_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "SRP_80_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "SRP_80_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "SRP_95_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "SRP_95_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "SRP_95_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "SRP_95_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "SRP_95_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "SRP_125_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "SRP_125_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "SRP_125_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "SRP_125_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "SRP_125_V33_shape.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_6.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_6.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_6.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_6.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_6.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_7.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_7.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_7.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_7.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_7.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_8.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_8.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_8.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_8.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_8.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_9.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_9.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_9.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_9.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_9.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_10.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_10.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_10.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_10.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_10.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_11.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_11.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_11.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_11.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_11.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_12.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_12.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_12.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_12.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_12.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_13.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_13.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_13.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_13.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_13.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_14.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_14.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_14.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_14.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_14.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_15.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_15.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_15.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_15.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_15.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_16.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_16.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_16.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_16.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_16.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_17.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_17.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_17.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_17.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_17.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_18.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_18.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_18.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_18.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_18.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_19.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_19.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_19.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_19.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_19.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_20.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_20.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_20.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_20.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_20.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_21.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_21.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_21.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_21.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_21.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_22.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_22.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_22.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_22.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_22.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_23.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_23.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_23.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_23.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_23.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_24.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_24.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_24.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_24.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_24.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_25.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_25.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase scoped pairing connections",
+    "image": "clover_25.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change endpoint annotation",
+    "image": "clover_25.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "clover_25.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00001_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00001_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00005_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00005_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00059_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00059_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00162_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00162_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00162_fresh02_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00162_fresh02_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00162_fresh03_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00162_fresh03_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00162_member1_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00162_member1_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00167_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00167_fresh01_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00167_fresh02_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00167_fresh02_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00167_fresh03_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00167_fresh03_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase dotplot legend",
+    "image": "RF00167_member1_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove MFE pair",
+    "image": "RF00167_member1_dotplot.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase arc legend",
+    "image": "3SKI_crossing_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break an arc",
+    "image": "3SKI_crossing_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase arc legend",
+    "image": "6P2H_crossing_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break an arc",
+    "image": "6P2H_crossing_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00167_rows0_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00167_rows0_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00167_rows1_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00167_rows1_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00167_rows2_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00167_rows2_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00167_rows3_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00167_rows3_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00167_rows4_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00167_rows4_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00167_rows5_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00167_rows5_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00162_rows0_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00162_rows0_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00162_rows1_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00162_rows1_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00162_rows2_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00162_rows2_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00162_rows3_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00162_rows3_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00162_rows4_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00162_rows4_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "change alignment cell",
+    "image": "RF00162_rows5_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase alignment legend",
+    "image": "RF00162_rows5_alignment_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "3SKI_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "3SKI_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "3SKI_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "3SKI_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "6P2H_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "6P2H_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "6P2H_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "6P2H_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "1KXK_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "1KXK_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "1KXK_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "1KXK_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "1U8D_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "1U8D_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "1U8D_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "1U8D_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "1Y26_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "1Y26_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "1Y26_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "1Y26_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "1Z43_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "1Z43_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "1Z43_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "1Z43_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "2A43_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "2A43_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "2A43_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "2A43_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "2DU3_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "2DU3_az20_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove projected marker",
+    "image": "2DU3_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase projected legend",
+    "image": "2DU3_az75_projection.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase interaction legend",
+    "image": "2GDI_multichain_contacts.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase interaction legend",
+    "image": "3TZR_multichain_contacts.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase interaction legend",
+    "image": "2GDI_interaction_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase interaction legend",
+    "image": "6P2H_interaction_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase interaction legend",
+    "image": "1Y26_interaction_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase interaction legend",
+    "image": "2GIS_interaction_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase second fold legend",
+    "image": "alt_e3656c7e9e760182_alternative_folds.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase second fold legend",
+    "image": "alt_02afd13c071e3d61_alternative_folds.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase second fold legend",
+    "image": "alt_29896a4f9e21939a_alternative_folds.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase second fold legend",
+    "image": "alt_eeaa8133fde01e27_alternative_folds.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase second fold legend",
+    "image": "alt_279d3e4eadcb4f98_alternative_folds.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_88a476c21e_conservation_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_88a476c21e_conservation_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_88a476c21e_conservation_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_88a476c21e_variable_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_88a476c21e_variable_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_88a476c21e_variable_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b12a5c1261_conservation_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b12a5c1261_conservation_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b12a5c1261_conservation_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b12a5c1261_variable_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b12a5c1261_variable_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b12a5c1261_variable_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b13b00f763_conservation_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b13b00f763_conservation_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b13b00f763_conservation_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b13b00f763_variable_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b13b00f763_variable_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_b13b00f763_variable_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_db75d65226_conservation_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_db75d65226_conservation_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_db75d65226_conservation_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_db75d65226_variable_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_db75d65226_variable_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_db75d65226_variable_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_266da0933c_conservation_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_266da0933c_conservation_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_266da0933c_conservation_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_266da0933c_variable_scope0.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_266da0933c_variable_scope1.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "erase legend",
+    "image": "RF00177_projection_266da0933c_variable_scope2.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "3SKI_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "3SKI_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "6P2H_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "6P2H_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "SRP_125_V33_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "SRP_125_V33_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "1KXK_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "1KXK_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00001_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00001_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00005_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00005_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00059_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00059_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00162_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00162_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00167_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00167_fresh01_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "SRP_110_V33_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "SRP_110_V33_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "1U8D_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "1U8D_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00001_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00001_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00005_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00005_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00059_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00059_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00162_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00162_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00167_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00167_fresh02_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "1Y26_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "1Y26_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00001_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00001_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00005_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00005_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00059_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00059_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00162_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00162_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "RF00167_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "RF00167_fresh03_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "SRP_65_V33_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "SRP_65_V33_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "remove topology legend",
+    "image": "1Z43_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "test": "break topology arc",
+    "image": "1Z43_FR3D_RNAplot_topology_arcs.png",
+    "passed": true,
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope00_direct_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope00_direct_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh02_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh02_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh02_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh02_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh02_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh02_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh02_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh02_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh02_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh02_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh02_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh02_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh02_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh02_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh02_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh02_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh03_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh03_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh03_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh03_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh03_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh03_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh03_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh03_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh03_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh03_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh03_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh03_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh03_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh03_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh03_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00167_fresh03_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GIS_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GIS_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GIS_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GIS_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GIS_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GIS_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GIS_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GIS_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2K4C_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2QUS_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3DIG_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3DIG_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3DIG_FR3D_RNAplot_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3DIG_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3DIG_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3DIG_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3DIG_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3DIG_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3DIG_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3PDR_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3PDR_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3PDR_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3PDR_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3PDR_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3PDR_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3PDR_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4FRN_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4FRN_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4FRN_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4FRN_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4FRN_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4FRN_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4FRN_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4FRN_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4P8Z_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4P8Z_FR3D_RNAplot_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4P8Z_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4P8Z_FR3D_RNAplot_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4P8Z_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4P8Z_FR3D_RNAplot_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4P8Z_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "4P8Z_FR3D_RNAplot_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB003409.1_96-167_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB003409.1_96-167_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB003409.1_96-167_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB003409.1_96-167_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB003409.1_96-167_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB003409.1_96-167_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB003409.1_96-167_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB003409.1_96-167_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB003409.1_96-167_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013372.1_8-81_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013372.1_8-81_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013372.1_8-81_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013372.1_8-81_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013372.1_8-81_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013372.1_8-81_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013372.1_8-81_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013372.1_8-81_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013372.1_8-81_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013373.1_3754-3825_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013373.1_3754-3825_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013373.1_3754-3825_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013373.1_3754-3825_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013373.1_3754-3825_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013373.1_3754-3825_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013373.1_3754-3825_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013373.1_3754-3825_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB013373.1_3754-3825_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB017063.1_58819-58900_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB017063.1_58819-58900_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB017063.1_58819-58900_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB017063.1_58819-58900_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB017063.1_58819-58900_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB017063.1_58819-58900_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB017063.1_58819-58900_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB017063.1_58819-58900_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB027572.1_4261-4342_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB027572.1_4261-4342_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB027572.1_4261-4342_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB027572.1_4261-4342_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB027572.1_4261-4342_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB027572.1_4261-4342_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB027572.1_4261-4342_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB027572.1_4261-4342_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_7799-7884_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_7799-7884_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_7799-7884_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_7799-7884_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_7799-7884_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_7799-7884_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_7799-7884_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_7799-7884_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_7799-7884_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_8065-8137_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_8065-8137_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_8065-8137_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_8065-8137_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_8065-8137_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_8065-8137_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_8065-8137_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_8065-8137_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031211.1_8065-8137_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2203-2276_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2678-2748_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2678-2748_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2678-2748_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2678-2748_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2678-2748_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2678-2748_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2678-2748_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2678-2748_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031213.1_2678-2748_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031214.1_4204-4277_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031214.1_4204-4277_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031214.1_4204-4277_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031214.1_4204-4277_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031214.1_4204-4277_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031214.1_4204-4277_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031214.1_4204-4277_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031214.1_4204-4277_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031214.1_4204-4277_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031215.1_9125-9195_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031215.1_9125-9195_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031215.1_9125-9195_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031215.1_9125-9195_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031215.1_9125-9195_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031215.1_9125-9195_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031215.1_9125-9195_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031215.1_9125-9195_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB031215.1_9125-9195_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035922.1_6128-6200_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035922.1_6128-6200_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035922.1_6128-6200_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035922.1_6128-6200_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035922.1_6128-6200_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035922.1_6128-6200_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035922.1_6128-6200_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035922.1_6128-6200_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035922.1_6128-6200_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035923.1_6106-6178_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035923.1_6106-6178_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035923.1_6106-6178_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035923.1_6106-6178_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035923.1_6106-6178_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035923.1_6106-6178_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035923.1_6106-6178_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035923.1_6106-6178_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB035923.1_6106-6178_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_6758-6687_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_6758-6687_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_6758-6687_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_6758-6687_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_6758-6687_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_6758-6687_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_6758-6687_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_6758-6687_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_6758-6687_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_15036-15107_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_15036-15107_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_15036-15107_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_15036-15107_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_15036-15107_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_15036-15107_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_15036-15107_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_15036-15107_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_15036-15107_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_36390-36319_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_36390-36319_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_36390-36319_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_36390-36319_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_36390-36319_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_36390-36319_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_36390-36319_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_36390-36319_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_36390-36319_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_82974-82901_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_82974-82901_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_82974-82901_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_82974-82901_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_82974-82901_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_82974-82901_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_82974-82901_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_82974-82901_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_82974-82901_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_84552-84472_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_84552-84472_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_84552-84472_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_84552-84472_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_84552-84472_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_84552-84472_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_84552-84472_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042240.3_84552-84472_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_6942-7011_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_6942-7011_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_6942-7011_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_6942-7011_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_6942-7011_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_6942-7011_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_6942-7011_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_6942-7011_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_6942-7011_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_14140-14072_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_14140-14072_scope00_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_14140-14072_scope00_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_14140-14072_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_14140-14072_scope00_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_14140-14072_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_14140-14072_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_14140-14072_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "AB042432.1_14140-14072_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_scope00_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_scope00_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_scope00_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope01_direct_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope01_direct_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope01_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope01_structured_4200.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00177_large_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "3SKI_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_125_V33_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh01_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh01_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh01_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh01_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1U8D_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_fresh02_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00059_fresh02_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Y26_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00005_fresh03_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_fresh03_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_65_V33_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "1Z43_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00001_member1_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "RF00162_member1_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_80_V33_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "SRP_95_V33_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_direct_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2DU3_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope01_direct_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope01_structured_1800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope01_structured_800.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "purple",
+    "passed": true,
+    "branch": "scoped"
+  },
+  {
+    "image": "2GDI_FR3D_RNAplot_scope01_structured_400.png",
+    "test": "remove scoped pair strokes",
+    "scope": "orange",
+    "passed": true,
+    "branch": "scoped"
+  }
+]

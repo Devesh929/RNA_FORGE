@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+run*/
+output*/
+local_artifacts/
+notebooks/*.ipynb
+assets/actual_gallery.jpg
+demo/images/
+demo/private/
+evidence/source_manifest.json
+.env

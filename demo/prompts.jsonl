@@ -1,0 +1,20 @@
+{"id": "RF01", "image": "images/RF01.png", "question": "How many variable nucleotides are endpoints of the purple stem pairing links?"}
+{"id": "RF02", "image": "images/RF02.png", "question": "How many high-identity nucleotides are endpoints of the purple stem pairing links?"}
+{"id": "RF03", "image": "images/RF03.png", "question": "How many G\u2013C or C\u2013G pairs form the purple stem?"}
+{"id": "RF04", "image": "images/RF04.png", "question": "How many pairs in the orange stem join one nucleotide in the first legend category and one in the third legend category?"}
+{"id": "RF05", "image": "images/RF05.png", "question": "Among the displayed alignment rows, how many have two-sided compatible substitutions at the consensus pair linking columns 1 and 237?"}
+{"id": "RF06", "image": "images/RF06.png", "question": "Which pair has greater predicted pairing probability: (5,112) or (54,105)?"}
+{"id": "RF07", "image": "images/RF07.png", "question": "How many unordered pairs of displayed arcs have interleaved sequence endpoints?"}
+{"id": "RF08", "image": "images/RF08.png", "question": "Which of the other three marked positions is closest to A in the image plane?"}
+{"id": "RF09", "image": "images/RF09.png", "question": "How many displayed contact arcs connect two different RNA chains?"}
+{"id": "RF10", "image": "images/RF10.png", "question": "How many displayed contacts belong to interaction class tWH?"}
+{"id": "RF11", "image": "images/RF11.png", "question": "How many base-pair arcs are shared by predicted folds A and B?"}
+{"id": "RF12", "image": "images/RF12.png", "question": "How many multibranch loops have at least two directly enclosed child helices, excluding the exterior loop?"}
+{"id": "RF13", "image": "images/RF13.png", "question": "What fraction of displayed pairs in the orange stem are G\u2013C or C\u2013G? Give a reduced fraction."}
+{"id": "RF14", "image": "images/RF14.png", "question": "Which highlighted stem contains more G\u2013C or C\u2013G pairs? Answer purple or orange."}
+{"id": "RF15", "image": "images/RF15.png", "question": "If every C is replaced by A in the purple stem, keeping endpoints fixed, how many displayed pairs become incompatible? Allow AU, UA, GC, CG, GU and UG only."}
+{"id": "RF16", "image": "images/RF16.png", "question": "Which highlighted stem contains more G\u2013C or C\u2013G pairs? Answer purple or orange."}
+{"id": "RF17", "image": "images/RF17.png", "question": "Which highlighted stem contains more G\u2013C or C\u2013G pairs? Answer purple or orange."}
+{"id": "RF18", "image": "images/RF18.png", "question": "Which of the other three marked positions is closest to A in the image plane?"}
+{"id": "RF19", "image": "images/RF19.png", "question": "How many base-pair arcs are shared by predicted folds A and B?"}
+{"id": "RF20", "image": "images/RF20.png", "question": "Which pair has greater predicted pairing probability: (5,66) or (7,64)?"}

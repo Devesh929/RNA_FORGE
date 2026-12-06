@@ -1,0 +1,7 @@
+numpy
+scipy
+pillow
+matplotlib
+opencv-python-headless
+biopython
+vtk>=9.3

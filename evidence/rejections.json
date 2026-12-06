@@ -1,0 +1,1207 @@
+[
+  {
+    "world": "SRP_110_V33",
+    "reason": "no two clear, distinct stems",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_conservation_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_conservation_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_conservation_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_conservation_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_conservation_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_conservation_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_variable_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_variable_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_variable_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_variable_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_variable_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_88a476c21e_variable_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_conservation_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_conservation_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_conservation_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_conservation_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_conservation_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_conservation_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_variable_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_variable_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_variable_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_variable_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_variable_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b12a5c1261_variable_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_conservation_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_conservation_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_conservation_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_conservation_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_conservation_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_conservation_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_variable_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_variable_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_variable_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_variable_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_variable_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_b13b00f763_variable_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_conservation_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_conservation_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_conservation_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_conservation_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_conservation_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_conservation_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_variable_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_variable_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_variable_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_variable_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_variable_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_db75d65226_variable_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_conservation_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_conservation_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_conservation_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_conservation_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_conservation_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_conservation_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_variable_scope0.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_variable_scope0.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_variable_scope1.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_variable_scope1.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_variable_scope2.png",
+    "scope": "purple",
+    "reason": "purple: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "image": "RF00177_projection_266da0933c_variable_scope2.png",
+    "scope": "orange",
+    "reason": "orange: disconnected/merged pair stroke",
+    "branch": "native"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_88a476c21e_conservation_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_88a476c21e_conservation_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_88a476c21e_conservation_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_88a476c21e_variable_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_88a476c21e_variable_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_88a476c21e_variable_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b12a5c1261_conservation_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b12a5c1261_conservation_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b12a5c1261_conservation_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b12a5c1261_variable_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b12a5c1261_variable_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b12a5c1261_variable_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b13b00f763_conservation_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b13b00f763_conservation_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b13b00f763_conservation_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b13b00f763_variable_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b13b00f763_variable_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_b13b00f763_variable_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_db75d65226_conservation_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_db75d65226_conservation_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_db75d65226_conservation_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_db75d65226_variable_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_db75d65226_variable_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_db75d65226_variable_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_266da0933c_conservation_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_266da0933c_conservation_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_266da0933c_conservation_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_266da0933c_variable_scope0.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_266da0933c_variable_scope1.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "native",
+    "image": "RF00177_projection_266da0933c_variable_scope2.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "world": "6P2H_FR3D_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "1KXK_FR3D_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "RF00167_fresh01_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "SRP_110_V33",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "RF00162_fresh02_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "RF00059_fresh03_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "RF00005_member1_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "RF00059_member1_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "RF00167_member1_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "2A43_FR3D_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "world": "5KPY_FR3D_RNAplot",
+    "reason": "no clear distinct stems",
+    "branch": "scoped"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_large_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_large_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "3SKI_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_125_V33_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_125_V33_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh01_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh01_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00005_fresh01_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00005_fresh01_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00059_fresh01_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00059_fresh01_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_fresh01_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_fresh01_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "1U8D_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh02_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh02_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00005_fresh02_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00005_fresh02_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00059_fresh02_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00059_fresh02_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00167_fresh02_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00167_fresh02_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "1Y26_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh03_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh03_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00005_fresh03_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_fresh03_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_fresh03_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00167_fresh03_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00167_fresh03_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_65_V33_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_65_V33_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "1Z43_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_member1_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_member1_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_member1_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_80_V33_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_80_V33_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_95_V33_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_95_V33_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2DU3_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2GDI_FR3D_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2GDI_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2GIS_FR3D_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2GIS_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2K4C_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2QUS_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "3DIG_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "3PDR_FR3D_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "3PDR_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "4FRN_FR3D_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "4FRN_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "4P8Z_FR3D_RNAplot_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "4P8Z_FR3D_RNAplot_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB003409.1_96-167_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB013372.1_8-81_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB013373.1_3754-3825_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB017063.1_58819-58900_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB017063.1_58819-58900_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB027572.1_4261-4342_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB027572.1_4261-4342_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB031211.1_7799-7884_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB031211.1_8065-8137_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB031213.1_2203-2276_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB031213.1_2678-2748_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB031214.1_4204-4277_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB031215.1_9125-9195_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB035922.1_6128-6200_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB035923.1_6106-6178_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB042240.3_6758-6687_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB042240.3_15036-15107_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB042240.3_36390-36319_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB042240.3_82974-82901_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB042240.3_84552-84472_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB042240.3_84552-84472_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB042432.1_6942-7011_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "AB042432.1_14140-14072_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_88a476c21e_scope00_direct_4200.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_88a476c21e_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_88a476c21e_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_b12a5c1261_scope00_direct_4200.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_b12a5c1261_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_b12a5c1261_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_b13b00f763_scope00_direct_4200.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_b13b00f763_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_b13b00f763_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_db75d65226_scope00_direct_4200.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_db75d65226_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_db75d65226_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_266da0933c_scope00_direct_4200.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_266da0933c_scope00_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_projection_266da0933c_scope00_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_large_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00177_large_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "3SKI_FR3D_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_125_V33_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_125_V33_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh01_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh01_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00005_fresh01_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00005_fresh01_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00059_fresh01_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00059_fresh01_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_fresh01_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_fresh01_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "1U8D_FR3D_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh02_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_fresh02_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00059_fresh02_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00059_fresh02_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "1Y26_FR3D_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00005_fresh03_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_fresh03_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_fresh03_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_65_V33_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_65_V33_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "1Z43_FR3D_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_member1_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00001_member1_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "RF00162_member1_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_80_V33_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_80_V33_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_95_V33_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "SRP_95_V33_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2DU3_FR3D_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2GDI_FR3D_RNAplot_scope01_direct_800.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  },
+  {
+    "branch": "scoped",
+    "image": "2GDI_FR3D_RNAplot_scope01_direct_400.png",
+    "reason": "no certified tasks, failed test, duplicate, or integrity failure"
+  }
+]

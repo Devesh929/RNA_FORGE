@@ -1,0 +1,32 @@
+{
+  "candidate_images": 600,
+  "accepted_images": 443,
+  "rejected_images": 157,
+  "verified_tasks": 4509,
+  "distinct_question_texts": 132,
+  "operation_labels": 45,
+  "source_world_labels": 102,
+  "provisional_split_groups": 25,
+  "accepted_by_representation": {
+    "native": 102,
+    "direct": 107,
+    "structured": 234
+  },
+  "candidate_by_representation": {
+    "native": 132,
+    "direct": 234,
+    "structured": 234
+  },
+  "qa_by_branch": {
+    "native": 730,
+    "scoped": 3779
+  },
+  "development_tasks": 3371,
+  "holdout_tasks": 1138,
+  "question_only_lookup_correct": 315,
+  "question_only_lookup_total": 1138,
+  "adversarial_checks": 961,
+  "matched_groups": 901,
+  "matched_representation_groups": 825,
+  "source_archive_sha256": "1836fdd44ec5f526050197d1da578eac24159b2e23fba5c6b40bcfd55f5565cb"
+}

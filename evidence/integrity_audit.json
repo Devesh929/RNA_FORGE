@@ -1,0 +1,1044 @@
+{
+  "accepted_image_integrity": "443/443",
+  "certificate_integrity": "4509/4509",
+  "matched_group_integrity": "901/901",
+  "unique_accepted_image_hashes": 443,
+  "test_failures": 0,
+  "development_tasks": 3371,
+  "holdout_tasks": 1138,
+  "question_only_lookup_correct": 315,
+  "question_only_lookup_total": 1138,
+  "question_only_lookup_accuracy": 0.27680140597539543,
+  "majority_strata": [
+    {
+      "family": "3d_projection",
+      "operation": "projected_distance",
+      "count": 62,
+      "majority_fraction": 0.3064516129032258,
+      "answers": {
+        "D": 19,
+        "C": 15,
+        "A": 16,
+        "B": 12
+      }
+    },
+    {
+      "family": "3d_projection",
+      "operation": "projected_order",
+      "count": 31,
+      "majority_fraction": 0.3225806451612903,
+      "answers": {
+        "B": 9,
+        "C": 10,
+        "D": 9,
+        "A": 3
+      }
+    },
+    {
+      "family": "alternative_folds",
+      "operation": "common_pairs",
+      "count": 5,
+      "majority_fraction": 0.2,
+      "answers": {
+        "18": 1,
+        "20": 1,
+        "23": 1,
+        "16": 1,
+        "13": 1
+      }
+    },
+    {
+      "family": "alternative_folds",
+      "operation": "gained_pairs",
+      "count": 5,
+      "majority_fraction": 0.6,
+      "answers": {
+        "1": 3,
+        "0": 2
+      }
+    },
+    {
+      "family": "alternative_folds",
+      "operation": "lost_pairs",
+      "count": 5,
+      "majority_fraction": 0.8,
+      "answers": {
+        "1": 4,
+        "2": 1
+      }
+    },
+    {
+      "family": "alternative_folds",
+      "operation": "pair_distance",
+      "count": 5,
+      "majority_fraction": 0.8,
+      "answers": {
+        "2": 4,
+        "1": 1
+      }
+    },
+    {
+      "family": "cloverleaf",
+      "operation": "both_endpoint_count",
+      "count": 40,
+      "majority_fraction": 1.0,
+      "answers": {
+        "0": 40
+      }
+    },
+    {
+      "family": "cloverleaf",
+      "operation": "compare",
+      "count": 17,
+      "majority_fraction": 0.7058823529411765,
+      "answers": {
+        "purple": 12,
+        "orange": 5
+      }
+    },
+    {
+      "family": "cloverleaf",
+      "operation": "endpoint_annotation_count",
+      "count": 40,
+      "majority_fraction": 0.4,
+      "answers": {
+        "6": 5,
+        "4": 16,
+        "1": 3,
+        "5": 5,
+        "2": 2,
+        "3": 8,
+        "7": 1
+      }
+    },
+    {
+      "family": "cloverleaf",
+      "operation": "gc_count",
+      "count": 40,
+      "majority_fraction": 0.325,
+      "answers": {
+        "5": 6,
+        "4": 13,
+        "1": 4,
+        "3": 11,
+        "2": 3,
+        "6": 3
+      }
+    },
+    {
+      "family": "cloverleaf",
+      "operation": "pair_count",
+      "count": 40,
+      "majority_fraction": 0.65,
+      "answers": {
+        "7": 14,
+        "5": 26
+      }
+    },
+    {
+      "family": "comparative_arcs",
+      "operation": "alignment_class_count",
+      "count": 113,
+      "majority_fraction": 0.22123893805309736,
+      "answers": {
+        "2": 19,
+        "7": 8,
+        "10": 4,
+        "1": 25,
+        "3": 17,
+        "4": 14,
+        "13": 3,
+        "11": 1,
+        "12": 1,
+        "9": 2,
+        "8": 3,
+        "6": 9,
+        "5": 7
+      }
+    },
+    {
+      "family": "comparative_arcs",
+      "operation": "arc_count",
+      "count": 12,
+      "majority_fraction": 0.5,
+      "answers": {
+        "22": 6,
+        "37": 6
+      }
+    },
+    {
+      "family": "conservation",
+      "operation": "both_endpoint_count",
+      "count": 2,
+      "majority_fraction": 0.5,
+      "answers": {
+        "1": 1,
+        "3": 1
+      }
+    },
+    {
+      "family": "conservation",
+      "operation": "compare",
+      "count": 1,
+      "majority_fraction": 1.0,
+      "answers": {
+        "orange": 1
+      }
+    },
+    {
+      "family": "conservation",
+      "operation": "endpoint_annotation_count",
+      "count": 2,
+      "majority_fraction": 0.5,
+      "answers": {
+        "2": 1,
+        "6": 1
+      }
+    },
+    {
+      "family": "conservation",
+      "operation": "missing_count",
+      "count": 2,
+      "majority_fraction": 1.0,
+      "answers": {
+        "0": 2
+      }
+    },
+    {
+      "family": "conservation",
+      "operation": "mixed_category_count",
+      "count": 2,
+      "majority_fraction": 1.0,
+      "answers": {
+        "0": 2
+      }
+    },
+    {
+      "family": "conservation",
+      "operation": "pair_count",
+      "count": 2,
+      "majority_fraction": 1.0,
+      "answers": {
+        "7": 2
+      }
+    },
+    {
+      "family": "crossing_arcs",
+      "operation": "arc_count",
+      "count": 2,
+      "majority_fraction": 0.5,
+      "answers": {
+        "25": 1,
+        "20": 1
+      }
+    },
+    {
+      "family": "crossing_arcs",
+      "operation": "crossing_count",
+      "count": 2,
+      "majority_fraction": 0.5,
+      "answers": {
+        "29": 1,
+        "28": 1
+      }
+    },
+    {
+      "family": "crossing_arcs",
+      "operation": "crossing_participants",
+      "count": 2,
+      "majority_fraction": 0.5,
+      "answers": {
+        "17": 1,
+        "16": 1
+      }
+    },
+    {
+      "family": "dotplot",
+      "operation": "mfe_count",
+      "count": 11,
+      "majority_fraction": 0.18181818181818182,
+      "answers": {
+        "33": 2,
+        "25": 1,
+        "31": 1,
+        "30": 1,
+        "39": 1,
+        "27": 1,
+        "21": 1,
+        "24": 2,
+        "20": 1
+      }
+    },
+    {
+      "family": "dotplot",
+      "operation": "probability_compare",
+      "count": 11,
+      "majority_fraction": 0.09090909090909091,
+      "answers": {
+        "5,112": 1,
+        "5,66": 1,
+        "72,81": 1,
+        "50,66": 1,
+        "82,90": 1,
+        "3,118": 1,
+        "44,58": 1,
+        "59,73": 1,
+        "10,92": 1,
+        "34,43": 1,
+        "60,74": 1
+      }
+    },
+    {
+      "family": "dotplot",
+      "operation": "probability_count",
+      "count": 12,
+      "majority_fraction": 0.16666666666666666,
+      "answers": {
+        "7": 2,
+        "36": 2,
+        "29": 1,
+        "26": 1,
+        "21": 2,
+        "27": 1,
+        "24": 1,
+        "23": 1,
+        "19": 1
+      }
+    },
+    {
+      "family": "interaction_arcs",
+      "operation": "contact_residue_count",
+      "count": 4,
+      "majority_fraction": 0.5,
+      "answers": {
+        "8": 2,
+        "4": 2
+      }
+    },
+    {
+      "family": "interaction_arcs",
+      "operation": "interaction_class_count",
+      "count": 4,
+      "majority_fraction": 0.5,
+      "answers": {
+        "4": 2,
+        "2": 2
+      }
+    },
+    {
+      "family": "interaction_arcs",
+      "operation": "shared_contact_residue_count",
+      "count": 4,
+      "majority_fraction": 1.0,
+      "answers": {
+        "0": 4
+      }
+    },
+    {
+      "family": "multichain_contacts",
+      "operation": "interchain_count",
+      "count": 2,
+      "majority_fraction": 0.5,
+      "answers": {
+        "2": 1,
+        "14": 1
+      }
+    },
+    {
+      "family": "multichain_contacts",
+      "operation": "intrachain_count",
+      "count": 4,
+      "majority_fraction": 0.5,
+      "answers": {
+        "23": 2,
+        "0": 2
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "delta_gc",
+      "count": 81,
+      "majority_fraction": 0.3950617283950617,
+      "answers": {
+        "1": 32,
+        "-2": 12,
+        "3": 16,
+        "2": 9,
+        "-1": 4,
+        "0": 8
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "more_fraction",
+      "count": 81,
+      "majority_fraction": 0.5432098765432098,
+      "answers": {
+        "orange": 44,
+        "purple": 37
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "more_gc",
+      "count": 73,
+      "majority_fraction": 0.7808219178082192,
+      "answers": {
+        "purple": 57,
+        "orange": 16
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "more_pairs",
+      "count": 57,
+      "majority_fraction": 1.0,
+      "answers": {
+        "purple": 57
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "orange_count",
+      "count": 97,
+      "majority_fraction": 1.0,
+      "answers": {
+        "5": 97
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "orange_fraction",
+      "count": 97,
+      "majority_fraction": 0.5051546391752577,
+      "answers": {
+        "4/5": 34,
+        "3/5": 49,
+        "2/5": 9,
+        "1/5": 5
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "orange_gc",
+      "count": 97,
+      "majority_fraction": 0.5051546391752577,
+      "answers": {
+        "4": 34,
+        "3": 49,
+        "2": 9,
+        "1": 5
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "orange_mutation",
+      "count": 97,
+      "majority_fraction": 0.5051546391752577,
+      "answers": {
+        "4": 34,
+        "3": 49,
+        "2": 9,
+        "1": 5
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "purple_count",
+      "count": 81,
+      "majority_fraction": 0.7037037037037037,
+      "answers": {
+        "7": 57,
+        "5": 24
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "purple_fraction",
+      "count": 81,
+      "majority_fraction": 0.2962962962962963,
+      "answers": {
+        "5/7": 24,
+        "1/5": 8,
+        "2/5": 4,
+        "6/7": 13,
+        "4/5": 12,
+        "3/7": 4,
+        "4/7": 12,
+        "1/7": 4
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "purple_gc",
+      "count": 81,
+      "majority_fraction": 0.2962962962962963,
+      "answers": {
+        "5": 24,
+        "1": 12,
+        "2": 4,
+        "6": 13,
+        "4": 24,
+        "3": 4
+      }
+    },
+    {
+      "family": "scoped_cloverleaf",
+      "operation": "purple_mutation",
+      "count": 81,
+      "majority_fraction": 0.2962962962962963,
+      "answers": {
+        "5": 24,
+        "1": 12,
+        "2": 4,
+        "6": 13,
+        "4": 24,
+        "3": 4
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "delta_gc",
+      "count": 23,
+      "majority_fraction": 0.391304347826087,
+      "answers": {
+        "-2": 4,
+        "1": 7,
+        "-1": 9,
+        "-3": 3
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "more_fraction",
+      "count": 23,
+      "majority_fraction": 0.6956521739130435,
+      "answers": {
+        "orange": 16,
+        "purple": 7
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "more_gc",
+      "count": 23,
+      "majority_fraction": 0.6956521739130435,
+      "answers": {
+        "orange": 16,
+        "purple": 7
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "orange_count",
+      "count": 23,
+      "majority_fraction": 0.7391304347826086,
+      "answers": {
+        "7": 17,
+        "8": 6
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "orange_fraction",
+      "count": 23,
+      "majority_fraction": 0.30434782608695654,
+      "answers": {
+        "6/7": 4,
+        "3/7": 7,
+        "5/8": 6,
+        "5/7": 6
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "orange_gc",
+      "count": 23,
+      "majority_fraction": 0.5217391304347826,
+      "answers": {
+        "6": 4,
+        "3": 7,
+        "5": 12
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "orange_mutation",
+      "count": 23,
+      "majority_fraction": 0.5217391304347826,
+      "answers": {
+        "6": 4,
+        "3": 7,
+        "5": 12
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "purple_count",
+      "count": 23,
+      "majority_fraction": 0.7391304347826086,
+      "answers": {
+        "7": 17,
+        "8": 6
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "purple_fraction",
+      "count": 23,
+      "majority_fraction": 0.6086956521739131,
+      "answers": {
+        "4/7": 14,
+        "1/2": 6,
+        "2/7": 3
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "purple_gc",
+      "count": 23,
+      "majority_fraction": 0.8695652173913043,
+      "answers": {
+        "4": 20,
+        "2": 3
+      }
+    },
+    {
+      "family": "scoped_large_rRNA",
+      "operation": "purple_mutation",
+      "count": 23,
+      "majority_fraction": 0.8695652173913043,
+      "answers": {
+        "4": 20,
+        "2": 3
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "delta_gc",
+      "count": 215,
+      "majority_fraction": 0.3581395348837209,
+      "answers": {
+        "0": 33,
+        "-1": 77,
+        "1": 34,
+        "2": 12,
+        "4": 4,
+        "5": 4,
+        "-2": 30,
+        "3": 13,
+        "-3": 8
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "more_fraction",
+      "count": 202,
+      "majority_fraction": 0.6138613861386139,
+      "answers": {
+        "orange": 124,
+        "purple": 78
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "more_gc",
+      "count": 182,
+      "majority_fraction": 0.6318681318681318,
+      "answers": {
+        "orange": 115,
+        "purple": 67
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "more_pairs",
+      "count": 179,
+      "majority_fraction": 0.5363128491620112,
+      "answers": {
+        "purple": 96,
+        "orange": 83
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "orange_count",
+      "count": 218,
+      "majority_fraction": 0.28440366972477066,
+      "answers": {
+        "7": 22,
+        "3": 44,
+        "4": 62,
+        "5": 41,
+        "6": 37,
+        "8": 12
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "orange_fraction",
+      "count": 218,
+      "majority_fraction": 0.1926605504587156,
+      "answers": {
+        "2/7": 9,
+        "1": 25,
+        "1/2": 30,
+        "0": 8,
+        "1/3": 9,
+        "2/3": 42,
+        "1/7": 4,
+        "4/7": 9,
+        "3/4": 30,
+        "3/8": 4,
+        "1/8": 4,
+        "5/6": 4,
+        "3/5": 9,
+        "4/5": 23,
+        "5/8": 4,
+        "1/4": 4
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "orange_gc",
+      "count": 218,
+      "majority_fraction": 0.3165137614678899,
+      "answers": {
+        "2": 66,
+        "3": 69,
+        "0": 8,
+        "4": 50,
+        "1": 12,
+        "5": 13
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "orange_mutation",
+      "count": 218,
+      "majority_fraction": 0.3165137614678899,
+      "answers": {
+        "2": 66,
+        "3": 69,
+        "0": 8,
+        "4": 50,
+        "1": 12,
+        "5": 13
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "purple_count",
+      "count": 218,
+      "majority_fraction": 0.21100917431192662,
+      "answers": {
+        "8": 22,
+        "3": 40,
+        "7": 46,
+        "5": 21,
+        "4": 42,
+        "2": 20,
+        "9": 5,
+        "6": 17,
+        "10": 5
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "purple_fraction",
+      "count": 218,
+      "majority_fraction": 0.18807339449541285,
+      "answers": {
+        "1/4": 22,
+        "2/3": 28,
+        "1": 25,
+        "2/7": 14,
+        "2/5": 12,
+        "4/7": 9,
+        "3/7": 10,
+        "1/2": 41,
+        "1/3": 18,
+        "5/7": 5,
+        "1/7": 4,
+        "5/6": 8,
+        "3/4": 13,
+        "7/10": 5,
+        "3/5": 4
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "purple_gc",
+      "count": 218,
+      "majority_fraction": 0.41284403669724773,
+      "answers": {
+        "2": 90,
+        "3": 40,
+        "4": 25,
+        "7": 9,
+        "5": 18,
+        "1": 36
+      }
+    },
+    {
+      "family": "scoped_secondary_structure",
+      "operation": "purple_mutation",
+      "count": 218,
+      "majority_fraction": 0.41284403669724773,
+      "answers": {
+        "2": 90,
+        "3": 40,
+        "4": 25,
+        "7": 9,
+        "5": 18,
+        "1": 36
+      }
+    },
+    {
+      "family": "shape",
+      "operation": "both_endpoint_count",
+      "count": 8,
+      "majority_fraction": 1.0,
+      "answers": {
+        "0": 8
+      }
+    },
+    {
+      "family": "shape",
+      "operation": "compare",
+      "count": 3,
+      "majority_fraction": 0.6666666666666666,
+      "answers": {
+        "orange": 2,
+        "purple": 1
+      }
+    },
+    {
+      "family": "shape",
+      "operation": "endpoint_annotation_count",
+      "count": 8,
+      "majority_fraction": 0.625,
+      "answers": {
+        "0": 5,
+        "2": 3
+      }
+    },
+    {
+      "family": "shape",
+      "operation": "missing_count",
+      "count": 8,
+      "majority_fraction": 0.875,
+      "answers": {
+        "0": 7,
+        "1": 1
+      }
+    },
+    {
+      "family": "shape",
+      "operation": "mixed_category_count",
+      "count": 8,
+      "majority_fraction": 0.625,
+      "answers": {
+        "0": 5,
+        "2": 2,
+        "1": 1
+      }
+    },
+    {
+      "family": "shape",
+      "operation": "pair_count",
+      "count": 8,
+      "majority_fraction": 0.375,
+      "answers": {
+        "6": 3,
+        "3": 3,
+        "7": 1,
+        "4": 1
+      }
+    },
+    {
+      "family": "topology_arcs",
+      "operation": "bulge",
+      "count": 24,
+      "majority_fraction": 0.375,
+      "answers": {
+        "0": 9,
+        "5": 2,
+        "2": 5,
+        "1": 8
+      }
+    },
+    {
+      "family": "topology_arcs",
+      "operation": "hairpin",
+      "count": 24,
+      "majority_fraction": 0.4583333333333333,
+      "answers": {
+        "3": 11,
+        "2": 9,
+        "1": 4
+      }
+    },
+    {
+      "family": "topology_arcs",
+      "operation": "internal",
+      "count": 24,
+      "majority_fraction": 0.25,
+      "answers": {
+        "0": 5,
+        "1": 5,
+        "3": 6,
+        "5": 3,
+        "2": 3,
+        "6": 1,
+        "4": 1
+      }
+    },
+    {
+      "family": "topology_arcs",
+      "operation": "junction",
+      "count": 24,
+      "majority_fraction": 0.6666666666666666,
+      "answers": {
+        "1": 16,
+        "0": 7,
+        "2": 1
+      }
+    },
+    {
+      "family": "topology_arcs",
+      "operation": "largest",
+      "count": 24,
+      "majority_fraction": 0.25,
+      "answers": {
+        "7": 6,
+        "9": 3,
+        "4": 4,
+        "6": 6,
+        "3": 1,
+        "10": 1,
+        "11": 1,
+        "13": 1,
+        "8": 1
+      }
+    },
+    {
+      "family": "topology_arcs",
+      "operation": "longest",
+      "count": 24,
+      "majority_fraction": 0.5833333333333334,
+      "answers": {
+        "8": 4,
+        "7": 14,
+        "16": 1,
+        "10": 1,
+        "6": 2,
+        "13": 1,
+        "9": 1
+      }
+    },
+    {
+      "family": "topology_arcs",
+      "operation": "pairs",
+      "count": 24,
+      "majority_fraction": 0.125,
+      "answers": {
+        "22": 2,
+        "18": 1,
+        "45": 1,
+        "23": 3,
+        "33": 3,
+        "25": 1,
+        "31": 1,
+        "21": 1,
+        "39": 2,
+        "20": 1,
+        "37": 1,
+        "30": 2,
+        "24": 2,
+        "32": 1,
+        "19": 1,
+        "29": 1
+      }
+    },
+    {
+      "family": "topology_arcs",
+      "operation": "stems",
+      "count": 24,
+      "majority_fraction": 0.25,
+      "answers": {
+        "4": 6,
+        "10": 3,
+        "6": 3,
+        "8": 2,
+        "7": 4,
+        "3": 1,
+        "9": 1,
+        "5": 3,
+        "12": 1
+      }
+    },
+    {
+      "family": "variable",
+      "operation": "both_endpoint_count",
+      "count": 2,
+      "majority_fraction": 0.5,
+      "answers": {
+        "6": 1,
+        "4": 1
+      }
+    },
+    {
+      "family": "variable",
+      "operation": "compare",
+      "count": 1,
+      "majority_fraction": 1.0,
+      "answers": {
+        "purple": 1
+      }
+    },
+    {
+      "family": "variable",
+      "operation": "endpoint_annotation_count",
+      "count": 2,
+      "majority_fraction": 0.5,
+      "answers": {
+        "12": 1,
+        "8": 1
+      }
+    },
+    {
+      "family": "variable",
+      "operation": "missing_count",
+      "count": 2,
+      "majority_fraction": 1.0,
+      "answers": {
+        "0": 2
+      }
+    },
+    {
+      "family": "variable",
+      "operation": "mixed_category_count",
+      "count": 2,
+      "majority_fraction": 1.0,
+      "answers": {
+        "0": 2
+      }
+    },
+    {
+      "family": "variable",
+      "operation": "pair_count",
+      "count": 2,
+      "majority_fraction": 1.0,
+      "answers": {
+        "7": 2
+      }
+    }
+  ],
+  "limitations": [
+    "This is a record and image-integrity audit; generation executed family-specific pixel decoders.",
+    "Split groups are provisional; not a homology or expert review.",
+    "Question-only baseline is a simple exact-wording lookup, not a VLM result.",
+    "No claim of universal visual correctness, full-structure reconstruction, or complete shortcut elimination."
+  ]
+}

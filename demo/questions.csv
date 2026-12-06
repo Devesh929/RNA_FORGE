@@ -1,0 +1,21 @@
+id,image,question
+RF01,images/RF01.png,How many variable nucleotides are endpoints of the purple stem pairing links?
+RF02,images/RF02.png,How many high-identity nucleotides are endpoints of the purple stem pairing links?
+RF03,images/RF03.png,How many G–C or C–G pairs form the purple stem?
+RF04,images/RF04.png,How many pairs in the orange stem join one nucleotide in the first legend category and one in the third legend category?
+RF05,images/RF05.png,"Among the displayed alignment rows, how many have two-sided compatible substitutions at the consensus pair linking columns 1 and 237?"
+RF06,images/RF06.png,"Which pair has greater predicted pairing probability: (5,112) or (54,105)?"
+RF07,images/RF07.png,How many unordered pairs of displayed arcs have interleaved sequence endpoints?
+RF08,images/RF08.png,Which of the other three marked positions is closest to A in the image plane?
+RF09,images/RF09.png,How many displayed contact arcs connect two different RNA chains?
+RF10,images/RF10.png,How many displayed contacts belong to interaction class tWH?
+RF11,images/RF11.png,How many base-pair arcs are shared by predicted folds A and B?
+RF12,images/RF12.png,"How many multibranch loops have at least two directly enclosed child helices, excluding the exterior loop?"
+RF13,images/RF13.png,What fraction of displayed pairs in the orange stem are G–C or C–G? Give a reduced fraction.
+RF14,images/RF14.png,Which highlighted stem contains more G–C or C–G pairs? Answer purple or orange.
+RF15,images/RF15.png,"If every C is replaced by A in the purple stem, keeping endpoints fixed, how many displayed pairs become incompatible? Allow AU, UA, GC, CG, GU and UG only."
+RF16,images/RF16.png,Which highlighted stem contains more G–C or C–G pairs? Answer purple or orange.
+RF17,images/RF17.png,Which highlighted stem contains more G–C or C–G pairs? Answer purple or orange.
+RF18,images/RF18.png,Which of the other three marked positions is closest to A in the image plane?
+RF19,images/RF19.png,How many base-pair arcs are shared by predicted folds A and B?
+RF20,images/RF20.png,"Which pair has greater predicted pairing probability: (5,66) or (7,64)?"

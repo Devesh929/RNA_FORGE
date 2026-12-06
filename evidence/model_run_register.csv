@@ -1,0 +1,7 @@
+provider,model_id,tool_condition,subset_id,n,correct,accuracy,status,notes
+Anthropic,,no_tool,,,,0.84,team_reported_unverified,approximate; denominator and exact version pending
+Anthropic,,python,,,,0.99,team_reported_unverified,approximate; denominator and exact version pending
+OpenAI,,no_tool,,,,,not_run,
+OpenAI,,python,,,,,not_run,
+Google,,no_tool,,,,,not_run,
+Google,,python,,,,,not_run,

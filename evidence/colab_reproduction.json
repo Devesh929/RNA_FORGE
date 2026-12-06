@@ -1,0 +1,21 @@
+{
+  "source": "user-provided Colab ZIP compared with existing local V4 release",
+  "colab_zip": "rnaforge_v4_20261206_164720_810760_output.zip",
+  "zip_crc_pass": true,
+  "accepted_png_count": 443,
+  "accepted_png_hash_matches": 443,
+  "accepted_png_byte_identical_to_local": 443,
+  "identical_files": {
+    "summary.json": true,
+    "config.json": true,
+    "tasks.jsonl": true,
+    "matched_experiments.jsonl": true,
+    "certificates.jsonl": true,
+    "prompts.jsonl": true,
+    "source_manifest.json": true,
+    "tests.json": true
+  },
+  "qa_reference_pixel_agreement": 4509,
+  "qa_count": 4509,
+  "scope": "Archive integrity and reproduction comparison, not new pixel-solver execution or expert review."
+}

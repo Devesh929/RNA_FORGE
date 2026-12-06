@@ -1,0 +1,29 @@
+{
+  "target_images": 600,
+  "world_limit": 80,
+  "scopes_per_world": 6,
+  "high_resolution": 1800,
+  "large_resolution": 4200,
+  "lower_resolutions": [
+    800,
+    400
+  ],
+  "representations": [
+    "direct",
+    "structured"
+  ],
+  "clovers": 20,
+  "dotplots": 20,
+  "alignment_variants": 6,
+  "pdb_limit": 8,
+  "angles": [
+    20,
+    75
+  ],
+  "large_members": 5,
+  "topology_arcs": 24,
+  "include_native": true,
+  "include_scoped": true,
+  "max_questions_per_image": 0,
+  "seed": 42
+}
