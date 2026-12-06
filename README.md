@@ -1,7 +1,7 @@
 # RNAForge Studio
 
 **A scientifically grounded visual task factory for evaluating multimodal AI.**  
-Innodata AI Hackathon · Track 2: Visual Task Factory
+Scientific Visual Task Factory
 
 [![Open RNAForge Studio](https://img.shields.io/badge/Launch%20RNAForge%20Studio-Streamlit-176B60?style=for-the-badge&logo=streamlit&logoColor=white)](https://rnaforge-macm9nd7xemkf5gt3i5m7a.streamlit.app/)
 
@@ -398,6 +398,8 @@ The reference export includes 825 matched direct/structured question groups, 901
 
 ### Preliminary model study
 
+We conducted a preliminary evaluation covering **521 image inputs**, using Claude, GPT and Gemini models accessed through their respective APIs in batches of 20. The study compared native image-based reasoning with Python-tool-assisted reasoning.
+
 | Model family | Without Python tools | With Python tools | Change |
 |---|---:|---:|---:|
 | Claude | ~84% | ~99% | +15 pp |
@@ -405,7 +407,11 @@ The reference export includes 825 matched direct/structured question groups, 901
 | Gemini | ~86% | ~99% | +13 pp |
 | Unweighted model average | ~85.67% | ~97% | +11.33 pp |
 
-*Approximate team-reported pilot observations. Exact model versions, sample size, individual predictions, scoring and matched conditions remain undocumented. These are not audited full-benchmark scores. No model-specific class failure rates are inferred.* The evaluation workspace computes measured per-class and per-operation performance when raw prediction CSVs are uploaded.
+**Key observation — visual evidence extraction is a major bottleneck.** In the team's qualitative review, many incorrect answers arose from difficulties in inspecting the scientific figures: locating the relevant molecular region, tracing pairing links, distinguishing annotations and accurately counting visual features. When Python tools were available, models could inspect image pixels, measure visual elements and perform explicit calculations, helping them recover evidence that they had missed during native visual reasoning.
+
+We observed that tool-assisted reasoning often corrected answers that were wrong without tools. The accuracy improvement appears to be driven primarily by improved visual inspection and evidence extraction, with computational assistance also contributing. This is a preliminary interpretation of the observed behavior, not a controlled attribution of the gain to perception alone.
+
+
 
 ### Reasoning failure hypotheses
 

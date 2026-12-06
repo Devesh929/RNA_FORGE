@@ -97,7 +97,7 @@ if str(ds.source)!=str(REFERENCE):
 if nav=='Atlas':
  left,right=st.columns([1.03,.97],gap='large')
  with left:
-  eyebrow('Innodata / Track 02 · visual task factory')
+  eyebrow('Scientific visual task factory')
   markup('<div class="rf-hero">Read the molecule.<br><em>Reason from the evidence.</em></div>')
   markup('<p class="rf-lede">An atlas of scientific RNA figures, generated from structured biological evidence and accompanied by executable questions and bounded visual verification.</p>')
   a,b=st.columns(2);a.button('Explore scientific classes',on_click=go,args=('Inspect',),type='primary',use_container_width=True);b.button('Create a benchmark',on_click=go,args=('Generate',),use_container_width=True)
@@ -295,4 +295,4 @@ elif nav=='Methods':
  section('Limitations and reproducibility');st.markdown('V4 certifies question-relevant evidence, not complete RNA graph reconstruction or arbitrary 3D molecular knowledge. Expert review, homology screening and redistribution clearance are pending. Figures include related resolution/representation variants. The reference Colab run matched the 443 accepted local image hashes and QA/experiment exports. Live generation in a new runtime can differ with fonts or graphics libraries.')
  st.download_button('Verification protocols', (ROOT/'PROTOCOLS.md').read_bytes(),file_name='PROTOCOLS.md',mime='text/markdown')
  if ds.zipped:st.download_button('Complete active benchmark ZIP',ds.source.read_bytes(),file_name='RNAForge_V4_reference.zip',mime='application/zip')
-markup('<div class="rf-foot"><span>RNAForge Studio · Innodata Track 2</span><span>Scientific evidence, not decorative dashboards.</span></div>')
+markup('<div class="rf-foot"><span>RNAForge Studio · Scientific visual reasoning</span><span>Scientific evidence, not decorative dashboards.</span></div>')
